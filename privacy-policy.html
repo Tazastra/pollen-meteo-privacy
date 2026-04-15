@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Politique de confidentialité — Pollen & Météo</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 760px;
+      margin: 40px auto;
+      padding: 0 20px 60px;
+      line-height: 1.6;
+      color: #222;
+      background: #fafafa;
+    }
+    h1 { color: #2e7d32; border-bottom: 2px solid #2e7d32; padding-bottom: 8px; }
+    h2 { color: #2e7d32; margin-top: 32px; }
+    .meta { color: #666; font-size: 0.9em; }
+    ul { padding-left: 24px; }
+    li { margin-bottom: 6px; }
+    code { background: #eee; padding: 2px 6px; border-radius: 3px; font-size: 0.9em; }
+    .highlight {
+      background: #e8f5e9;
+      border-left: 4px solid #2e7d32;
+      padding: 12px 16px;
+      margin: 16px 0;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Politique de confidentialité</h1>
+  <p class="meta">Application : <strong>Pollen &amp; Météo</strong> (<code>com.pollenmeteo.app</code>)<br>
+  Éditeur : Erwan<br>
+  Dernière mise à jour : 15 avril 2026</p>
+
+  <div class="highlight">
+    <strong>En résumé :</strong> aucune donnée personnelle ou de santé ne quitte votre appareil.
+    Seules des coordonnées GPS ou un nom de commune, non rattachés à votre identité, sont
+    transmis aux services météo et pollen publics.
+  </div>
+
+  <h2>Données stockées sur votre appareil</h2>
+  <ul>
+    <li>Allergènes sélectionnés</li>
+    <li>Villes sauvegardées</li>
+    <li>Rappels de traitement</li>
+    <li>Historique de symptômes (90 jours maximum)</li>
+    <li>Préférences de notifications</li>
+  </ul>
+  <p>Ces données sont conservées uniquement dans la mémoire locale de votre téléphone (via <code>SharedPreferences</code>). Elles ne sont ni sauvegardées en ligne, ni partagées, ni analysées.</p>
+
+  <h2>Données de santé (RGPD)</h2>
+  <p>Vos allergènes et votre historique de symptômes sont considérés comme des
+  <strong>données de santé</strong> au sens du RGPD. Ils <strong>ne quittent jamais votre appareil</strong>
+  et ne sont transmis à aucun serveur. Aucun profilage n'est effectué.</p>
+
+  <h2>Position GPS</h2>
+  <p>L'application utilise votre position GPS <strong>en temps réel</strong> pour afficher la
+  météo et les pollens de votre emplacement actuel. Votre position n'est <strong>jamais
+  enregistrée</strong>, ni transmise à un tiers, ni reliée à votre identité.</p>
+
+  <h2>Services externes utilisés</h2>
+  <ul>
+    <li><strong>Open-Meteo</strong> — météo (<code>api.open-meteo.com</code>), qualité d'air et pollen (<code>air-quality-api.open-meteo.com</code>), et recherche de villes (<code>geocoding-api.open-meteo.com</code>). Seules les coordonnées GPS ou un nom de commune sont transmis, de façon anonyme.</li>
+    <li><strong>Base Adresse Nationale</strong> (<code>api-adresse.data.gouv.fr</code>) — recherche d'adresses et géocodage inverse en France. Service public gratuit, aucune donnée personnelle transmise.</li>
+    <li><strong>wttr.in</strong> — météo de secours si Open-Meteo est indisponible. Seul le nom de la commune est transmis.</li>
+    <li><strong>Firebase Cloud Messaging</strong> (Google) — utilisé pour d'éventuelles notifications push ; seul un jeton technique anonyme est transmis à Google.</li>
+    <li><strong>Google AdMob</strong> — publicité ; peut collecter l'identifiant publicitaire de l'appareil conformément à la <a href="https://policies.google.com/privacy">politique de confidentialité de Google</a>.</li>
+  </ul>
+  <p>Aucun de ces services ne reçoit votre identité, vos allergènes, votre historique de symptômes, ni aucune donnée de santé.</p>
+
+  <h2>Notifications</h2>
+  <p>Les alertes météo, alertes pollen et rappels de traitement sont gérés
+  <strong>localement</strong> sur votre appareil. Aucun serveur externe n'envoie de notifications push
+  liées à vos données de santé.</p>
+
+  <h2>Publicité</h2>
+  <p>L'application affiche des publicités via <strong>Google AdMob</strong>. AdMob peut utiliser
+  l'identifiant publicitaire de votre appareil pour personnaliser les annonces. Vous pouvez
+  réinitialiser ou désactiver cet identifiant dans les paramètres Android de votre téléphone
+  (<em>Paramètres → Confidentialité → Annonces</em>).</p>
+
+  <h2>Permissions demandées</h2>
+  <ul>
+    <li><strong>Localisation précise</strong> — pour afficher la météo et les pollens de votre position</li>
+    <li><strong>Notifications</strong> — pour les alertes et rappels de traitement</li>
+    <li><strong>Alarmes programmées</strong> — pour les rappels de traitement à l'heure exacte</li>
+    <li><strong>Démarrage automatique</strong> — pour restaurer les alarmes après un redémarrage</li>
+    <li><strong>Optimisation de batterie</strong> — pour garantir la fiabilité des rappels et de la notification permanente (fonctionnalité optionnelle)</li>
+    <li><strong>Internet</strong> — pour interroger les services météo et pollen</li>
+  </ul>
+
+  <h2>Vos droits</h2>
+  <ul>
+    <li>Consulter et modifier vos données à tout moment dans les paramètres de l'application</li>
+    <li>Supprimer toutes vos données en un clic : <em>Paramètres → Données → Supprimer toutes les données</em></li>
+    <li>Désinstaller l'application pour effacer définitivement toute trace sur votre appareil</li>
+    <li>Droits RGPD : accès, rectification, effacement, opposition — applicables directement via l'app puisque toutes les données vous appartiennent et restent sur votre téléphone</li>
+  </ul>
+
+  <h2>Enfants</h2>
+  <p>L'application n'est pas spécifiquement destinée aux enfants de moins de 13 ans et
+  ne collecte sciemment aucune donnée les concernant.</p>
+
+  <h2>Modifications de cette politique</h2>
+  <p>Cette politique peut être mise à jour. La date de dernière mise à jour est indiquée en haut
+  de ce document. Les changements significatifs seront annoncés dans l'application.</p>
+
+  <h2>Contact</h2>
+  <p>Pour toute question relative à vos données ou à cette politique, vous pouvez contacter
+  le développeur via la fiche de l'application sur le Google Play Store.</p>
+
+</body>
+</html>
+</content>
